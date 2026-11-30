@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e327869-557f-423b-b7a5-afe537de2295/console.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e327869-557f-423b-b7a5-afe537de2295/console_1.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e327869-557f-423b-b7a5-afe537de2295/console_2.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e327869-557f-423b-b7a5-afe537de2295/console_3.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1e327869-557f-423b-b7a5-afe537de2295/console_4.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$PROJECT_DIR$/sql/001_sample.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$PROJECT_DIR$/sql/002_sample_data.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$PROJECT_DIR$/sql/010_homework.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+    <file url="file://$PROJECT_DIR$/sql/queries_sample.sql" value="1e327869-557f-423b-b7a5-afe537de2295" />
+  </component>
+</project>
